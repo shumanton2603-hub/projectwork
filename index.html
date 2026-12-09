@@ -1,21 +1,77 @@
-<html>
+html>
 <head>
   <style>
-   .heder{
-    background:yellow;
-    height:100px;
-    width:1000px;
-    text-align:center;
-    font-size:50px
+    table {
+      width: 1000px;
+      margin: 0 auto;
+      border-collapse: collapse;
+    }
+    td {
+      border: 2px solid black;
+      padding: 15px;
+      vertical-align: top;
+    }
+    .heder {
+      background: green;
+      height: 100px;
+      text-align: center;
+      font-size: 40px;
+      vertical-align: middle;
+    }
+    .menu {
+      height: 60px;
+      background: blue;
+      text-align: center;
+      font-size: 24px;
+      width: 33.33%;
+      vertical-align: middle;
+    }
+    .photo {
+      height: 300px;
+      text-align: center;
+      background: white;
+      font-size: 20px;
+    }
+    .info {
+      height: 300px;
+      font-size: 22px;
+      background: yellow;
+    }
+    .email {
+      height: 70px;
+      background: brown;
+      text-align: center;
+      font-size: 22px;
+      vertical-align: middle;
     }
   </style>
-  <body>
-    <div class="heder">Портфоліо</div>
-<style>
-  .main{
-    background:green;
-    height:150px;
-  width:1250px;
-}
+</head>
+<body>
 
-</style>
+  <table>
+    <tr>
+      <td colspan="3" class="heder">Портфоліо</td>
+    </tr>
+
+    <tr>
+      <td class="menu">Про мене</td>
+      <td class="menu">ksle</td>
+      <td class="menu">neje</td>
+    </tr>
+
+    <tr>
+      <td class="photo">фото</td>
+      <td colspan="2" class="info">
+        Шумейко Антон Геннадійович 
+        учень 2 лінгвістичного 2 курс
+        ніжинського міського ліцею<br>
+      </td>
+    </tr>
+
+      <td colspan="3" class="email">Email: shumanton2603@gmail.com</td>
+    </tr>
+  </table>
+
+</body>
+</html>
+
